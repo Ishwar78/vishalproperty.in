@@ -46,8 +46,7 @@ JWT_SECRET=your_jwt_secret_key_here
 JWT_EXPIRE=7d
 CORS_ORIGIN=http://localhost:8080
 
-ADMIN_EMAIL=admin@vishalproperties.com
-ADMIN_PASSWORD=Admin@12345
+
 ```
 
 Get your MongoDB URI from MongoDB Atlas:
